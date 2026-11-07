@@ -1,0 +1,388 @@
+{
+  "Schema": "Industrial.ShapeMatching.PrivateLED.Result.v1",
+  "Completed": true,
+  "AllPassed": true,
+  "Count": 8,
+  "TP": 8,
+  "FP": 0,
+  "FN": 0,
+  "CallsPerFrame": 1,
+  "InputManifestSHA256": "e16a136eb3e2334aa1b87523c0f96e1bea50b62f787f491a4f298ed8b01582dd",
+  "Template": {
+    "File": "led-template.gray",
+    "Width": 120,
+    "Height": 120,
+    "SourceSHA256": "0608863640938f99354e9c9bae973ff8911d3dd039a2e305dce5f481dc809c58",
+    "GraySHA256": "f118ad9b75e3b6aea13030415e1d49ac2fa6eba2b800855ed17f0e27b81b2fbb"
+  },
+  "Mask": {
+    "File": "led-mask.gray",
+    "Width": 120,
+    "Height": 120,
+    "SourceSHA256": "3f6a8f3dcf59561a8a481f993643fe41cc5f3c2f51c38594a5cf236dcfe32031",
+    "GraySHA256": "cee2e6476eae834c93a15fc6961366deb4f42b7ef033038eb444c80f11fb6120"
+  },
+  "Conversion": "RGB decoded by Pillow; positive double BT.601 .114*B+.587*G+.299*R+.5 cast to uint8 for template/scenes; integer BT.601 mask nonzero semantics; no resizing/smoothing/synthetic images",
+  "Training": {
+    "PyramidLevels": 2,
+    "EdgeThreshold": 50,
+    "MaxFeatures": 128,
+    "LearningPolicy": 0,
+    "WeakThresholdPercent": 50,
+    "MinContourLength": 0,
+    "StrongSupportPercent": 25
+  },
+  "Search": {
+    "MinimumAngle": -180,
+    "MaximumAngle": 180,
+    "MinimumScale": 1,
+    "MaximumScale": 1,
+    "MinimumScore": 70,
+    "MaxMatches": 1,
+    "CandidateCount": 64,
+    "Threads": 1,
+    "Polarity": 2,
+    "MinCenterDistance": 0,
+    "Roi": null
+  },
+  "Model": {
+    "Width": 120,
+    "Height": 120,
+    "PyramidLevels": 2,
+    "FeatureCount": 65
+  },
+  "AssemblySHA256": "2e603a778bbf68e03e2c85c5e6479108bd6de2874607ef6060c8e7da42f9c203",
+  "Runtime": ".NET 10.0.3",
+  "NativeModules": [],
+  "Notes": [
+    "Eight photographs are the complete photograph subset of the frozen fixture manifest; there is no ninth photograph in this manifest.",
+    "Approximate independent center truth,12px/10deg tolerance,180deg symmetry; this is detection evidence,not physical metrology.",
+    "Public SDK direct managed pipeline, no product Gaussian3x3 sigma0.8 retry wrapper, no threshold or truth-guided pose changes.",
+    "One call/frame; elapsed times are descriptive correctness-run observations, not controlled speed or 10ms acceptance.",
+    "Original PNG and temporary raw pixel files are private local validation inputs,excluded from publication.",
+    "Photo 1 is the original training-source image. The remaining seven photographs show the same LED sample, not seven independent part types. No private image files are included in this repository."
+  ],
+  "Rows": [
+    {
+      "Id": "photo-1",
+      "SourceSHA256": "fdee46e27965337d94dcd2a700feea4780197c737ca2418437aced5d6d77cc3a",
+      "GraySHA256": "7e91c4a7a066c6a12a7052e271bf1ca4521e5436954b7e664462e8ab5fa0be59",
+      "Width": 768,
+      "Height": 576,
+      "Truth": {
+        "Kind": "positive",
+        "X": 480.5,
+        "Y": 316.5,
+        "Angle": 0.0,
+        "AnglePeriod": 180,
+        "PositionTolerance": 12,
+        "AngleTolerance": 10,
+        "Evidence": "Independent dark-chip centroids (<75, two largest central components); rigid pair pose relative to saved source1 training pixels; approximate under perspective"
+      },
+      "Passed": true,
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "Matches": [
+        {
+          "X": 480.64571092118956,
+          "Y": 316.5177921598574,
+          "Angle": -0.11452998305423989,
+          "Scale": 1,
+          "Score": 95.04761904761905,
+          "Width": 120,
+          "Height": 120
+        }
+      ],
+      "Errors": [
+        {
+          "PositionError": 0.1467931657343116,
+          "AngleError": 0.11452998305423989,
+          "Finite": true,
+          "Good": true
+        }
+      ]
+    },
+    {
+      "Id": "photo-2",
+      "SourceSHA256": "5913b70e2a14a5987244f255a51ddf902b1b2ab49511d1627ff6dbddc4c3069e",
+      "GraySHA256": "967b3cd38adaae2153239ea2609163715495420a756f0bf3642f0fe6cec9bd07",
+      "Width": 768,
+      "Height": 576,
+      "Truth": {
+        "Kind": "positive",
+        "X": 484.35878736518407,
+        "Y": 287.239758207858,
+        "Angle": 0.3479005603601822,
+        "AnglePeriod": 180,
+        "PositionTolerance": 12,
+        "AngleTolerance": 10,
+        "Evidence": "Independent dark-chip centroids (<75, two largest central components); rigid pair pose relative to saved source1 training pixels; approximate under perspective"
+      },
+      "Passed": true,
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "Matches": [
+        {
+          "X": 485,
+          "Y": 291,
+          "Angle": 3.78125,
+          "Scale": 1,
+          "Score": 81.28571428571429,
+          "Width": 120,
+          "Height": 120
+        }
+      ],
+      "Errors": [
+        {
+          "PositionError": 3.814521199104645,
+          "AngleError": 3.4333494396398176,
+          "Finite": true,
+          "Good": true
+        }
+      ]
+    },
+    {
+      "Id": "photo-3",
+      "SourceSHA256": "42fa6e555da1d5d7f7ef96dd442a98a0e98ee8c30be77410a574111c43957e21",
+      "GraySHA256": "96be872f07cb601ec8bb1ea56d93e4ae2da9a1f353068f535e47b955e61f2bf0",
+      "Width": 768,
+      "Height": 576,
+      "Truth": {
+        "Kind": "positive",
+        "X": 432.79293319772205,
+        "Y": 288.25785119379265,
+        "Angle": 1.8834894441722432,
+        "AnglePeriod": 180,
+        "PositionTolerance": 12,
+        "AngleTolerance": 10,
+        "Evidence": "Independent dark-chip centroids (<75, two largest central components); rigid pair pose relative to saved source1 training pixels; approximate under perspective"
+      },
+      "Passed": true,
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "Matches": [
+        {
+          "X": 433.6991110716811,
+          "Y": 289.3402082974036,
+          "Angle": 1.0950936182389448,
+          "Scale": 1,
+          "Score": 82.66666666666667,
+          "Width": 120,
+          "Height": 120
+        }
+      ],
+      "Errors": [
+        {
+          "PositionError": 1.4116144087497915,
+          "AngleError": 0.7883958259332984,
+          "Finite": true,
+          "Good": true
+        }
+      ]
+    },
+    {
+      "Id": "photo-4",
+      "SourceSHA256": "3a50c28c90151afde2fdbe4027f3494711436fb3cbb4c470ac8b1c80b59ddf8e",
+      "GraySHA256": "7c3bd0ffd4501be6c31fdd451ba1cbff50c4dde020c79bf0b753ad689f6c5861",
+      "Width": 768,
+      "Height": 576,
+      "Truth": {
+        "Kind": "positive",
+        "X": 433.14915042848764,
+        "Y": 311.84752647428814,
+        "Angle": -1.714958738204974,
+        "AnglePeriod": 180,
+        "PositionTolerance": 12,
+        "AngleTolerance": 10,
+        "Evidence": "Independent dark-chip centroids (<75, two largest central components); rigid pair pose relative to saved source1 training pixels; approximate under perspective"
+      },
+      "Passed": true,
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "Matches": [
+        {
+          "X": 432.9627554939622,
+          "Y": 312.0341235379934,
+          "Angle": -2.0441142562028176,
+          "Scale": 1,
+          "Score": 78.9047619047619,
+          "Width": 120,
+          "Height": 120
+        }
+      ],
+      "Errors": [
+        {
+          "PositionError": 0.2637452100042176,
+          "AngleError": 0.3291555179978436,
+          "Finite": true,
+          "Good": true
+        }
+      ]
+    },
+    {
+      "Id": "photo-5",
+      "SourceSHA256": "0109480c57a7079b08021d19bbadf406ce12c7dacd66761a4c0611b15f044e8e",
+      "GraySHA256": "bc954cd830ec1d3678b090b720926e2a2f51cff8b3aecd0a13f139db874b2600",
+      "Width": 768,
+      "Height": 576,
+      "Truth": {
+        "Kind": "positive",
+        "X": 419.8236900284162,
+        "Y": 272.1102447959875,
+        "Angle": 0.7826353158748497,
+        "AnglePeriod": 180,
+        "PositionTolerance": 12,
+        "AngleTolerance": 10,
+        "Evidence": "Independent dark-chip centroids (<75, two largest central components); rigid pair pose relative to saved source1 training pixels; approximate under perspective"
+      },
+      "Passed": true,
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "Matches": [
+        {
+          "X": 420.2057519190238,
+          "Y": 271.92817097147883,
+          "Angle": 1.4005582015492077,
+          "Scale": 1,
+          "Score": 82.0952380952381,
+          "Width": 120,
+          "Height": 120
+        }
+      ],
+      "Errors": [
+        {
+          "PositionError": 0.42322826680865855,
+          "AngleError": 0.617922885674358,
+          "Finite": true,
+          "Good": true
+        }
+      ]
+    },
+    {
+      "Id": "photo-6",
+      "SourceSHA256": "002c4386fc82eff6806950976d25e444fa08cb900f9b737a3301fcfc364f1b3f",
+      "GraySHA256": "057e328e238144ff3382011f68ff697f7573e0bacb516720adcc826e8bd9c05d",
+      "Width": 768,
+      "Height": 576,
+      "Truth": {
+        "Kind": "positive",
+        "X": 451.03054287793833,
+        "Y": 195.63460737326704,
+        "Angle": 0.9769205972830041,
+        "AnglePeriod": 180,
+        "PositionTolerance": 12,
+        "AngleTolerance": 10,
+        "Evidence": "Independent dark-chip centroids (<75, two largest central components); rigid pair pose relative to saved source1 training pixels; approximate under perspective"
+      },
+      "Passed": true,
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "Matches": [
+        {
+          "X": 452,
+          "Y": 198,
+          "Angle": -172.21875,
+          "Scale": 1,
+          "Score": 79,
+          "Width": 120,
+          "Height": 120
+        }
+      ],
+      "Errors": [
+        {
+          "PositionError": 2.556350795590997,
+          "AngleError": 6.804329402717002,
+          "Finite": true,
+          "Good": true
+        }
+      ]
+    },
+    {
+      "Id": "photo-7",
+      "SourceSHA256": "f0e3ac4a98508d13d88df50230aab586f9b1dff1564c002cf3d0d96999c4f2b4",
+      "GraySHA256": "d6f930c3791f9ecbff9409952410dca93f319de1fe7e6610464422ccf0df0c24",
+      "Width": 768,
+      "Height": 576,
+      "Truth": {
+        "Kind": "positive",
+        "X": 411.6813145248882,
+        "Y": 263.0142425547105,
+        "Angle": 0.028335816820351068,
+        "AnglePeriod": 180,
+        "PositionTolerance": 12,
+        "AngleTolerance": 10,
+        "Evidence": "Independent dark-chip centroids (<75, two largest central components); rigid pair pose relative to saved source1 training pixels; approximate under perspective"
+      },
+      "Passed": true,
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "Matches": [
+        {
+          "X": 409.15665197582894,
+          "Y": 268.1091219981482,
+          "Angle": -177.03936258311768,
+          "Scale": 1,
+          "Score": 84.19047619047619,
+          "Width": 120,
+          "Height": 120
+        }
+      ],
+      "Errors": [
+        {
+          "PositionError": 5.686098621180135,
+          "AngleError": 2.932301600061976,
+          "Finite": true,
+          "Good": true
+        }
+      ]
+    },
+    {
+      "Id": "photo-8",
+      "SourceSHA256": "0db5b46dfa39ffb4ac9922200fcb07e38b6b49d752ef639bc47e98693c3a3ef8",
+      "GraySHA256": "e6a43c20b1b3e0841e375e1baf233e3ac4fbd790973fb2d8eaac4354e8f27a95",
+      "Width": 768,
+      "Height": 576,
+      "Truth": {
+        "Kind": "positive",
+        "X": 412.09698897641596,
+        "Y": 363.3963713518669,
+        "Angle": 7.909902214281009,
+        "AnglePeriod": 180,
+        "PositionTolerance": 12,
+        "AngleTolerance": 10,
+        "Evidence": "Independent dark-chip centroids (<75, two largest central components); rigid pair pose relative to saved source1 training pixels; approximate under perspective"
+      },
+      "Passed": true,
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "Matches": [
+        {
+          "X": 409.4726779838602,
+          "Y": 369.98798731065904,
+          "Angle": -172.08730142701341,
+          "Scale": 1,
+          "Score": 72.85714285714286,
+          "Width": 120,
+          "Height": 120
+        }
+      ],
+      "Errors": [
+        {
+          "PositionError": 7.094815651858217,
+          "AngleError": 0.002796358705580815,
+          "Finite": true,
+          "Good": true
+        }
+      ]
+    }
+  ],
+  "FullLocalReportSHA256": "dba44cfa1e619557f0359ec06254cec96f3a7bb90f7ecca704eee7f53c0084bf"
+}

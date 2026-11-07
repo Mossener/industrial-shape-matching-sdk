@@ -1,0 +1,32 @@
+name: Verify SDK
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  managed:
+    strategy:
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: dotnet build Industrial.ShapeMatching.slnx -c Release
+      - run: dotnet run --no-build --project tests/Industrial.ShapeMatching.Tests -c Release
+      - run: dotnet run --no-build --project tests/Industrial.ShapeMatching.Kernel.Tests -c Release
+      - run: dotnet run --no-build --project examples/MatchImage -c Release
+      - run: dotnet pack src/Industrial.ShapeMatching/Industrial.ShapeMatching.csproj -c Release --no-build -o artifacts/packages
+  native:
+    strategy:
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S native -B native/build -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build native/build --config Release
+      - run: ctest --test-dir native/build -C Release --output-on-failure

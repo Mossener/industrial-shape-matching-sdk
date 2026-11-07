@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+.cache/
+artifacts/
+build/
+*.user
+*.suo
+*.nupkg
+*.snupkg
+.vs/
+.idea/
+.env
+.env.*
+*.pem
+*.key

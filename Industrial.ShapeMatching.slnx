@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Industrial.ShapeMatching/Industrial.ShapeMatching.csproj" />
+  </Folder>
+  <Folder Name="/examples/">
+    <Project Path="examples/MatchImage/MatchImage.csproj" />
+    <Project Path="examples/Benchmark/Benchmark.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Industrial.ShapeMatching.Tests/Industrial.ShapeMatching.Tests.csproj" />
+    <Project Path="tests/Industrial.ShapeMatching.Kernel.Tests/Industrial.ShapeMatching.Kernel.Tests.csproj" />
+  </Folder>
+</Solution>

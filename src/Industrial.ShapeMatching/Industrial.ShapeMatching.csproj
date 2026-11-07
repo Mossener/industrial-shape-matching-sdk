@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <PlatformTarget>x64</PlatformTarget>
+    <Optimize>true</Optimize>
+    <Version>0.1.0</Version>
+    <Description>Direction-code voting and coarse-to-fine shape matching for grayscale images.</Description>
+    <PackageId>Industrial.ShapeMatching</PackageId>
+    <RepositoryUrl>https://github.com/Mossener/industrial-shape-matching-sdk</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/README.md" />
+    <None Include="../../README.zh-CN.md" Pack="true" PackagePath="/README.zh-CN.md" />
+    <None Include="../../LICENSE" Pack="true" PackagePath="/" />
+    <None Include="../../THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="/THIRD-PARTY-NOTICES.md" />
+    <None Include="../../licenses/dotnet-runtime-MIT.txt" Pack="true" PackagePath="licenses/" />
+    <None Update="source-provenance.json" Pack="true" PackagePath="/source-provenance.json" />
+  </ItemGroup>
+</Project>

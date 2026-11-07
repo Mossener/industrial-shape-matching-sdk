@@ -1,0 +1,59 @@
+{
+  "SourceRepository": "https://github.com/Mossener/CKVisionBuilder-x64",
+  "SourceCommit": "57800a7a84b19ec90de9f18ac3ff210b0c418d97",
+  "Files": [
+    {
+      "SourcePath": "src/tests/VendorVote.Core.Tests/Program.cs",
+      "GitBlob": "36eb31ad4593084b160999f29e6a28d2553e1fab",
+      "Destination": "tests/Industrial.ShapeMatching.Tests/Program.cs"
+    },
+    {
+      "SourcePath": "src/tests/VendorVote.Core.Tests/ConstrainedPose.cs",
+      "GitBlob": "31f03343a7999816174aa3a8e9c766bb811ce2f7",
+      "Destination": "tests/Industrial.ShapeMatching.Tests/ConstrainedPose.cs"
+    },
+    {
+      "SourcePath": "src/tests/VendorVote.Core.Tests/SignalSupport.cs",
+      "GitBlob": "d8fafd2ab5ee2f381d59ab02cd7a7273b266edc7",
+      "Destination": "tests/Industrial.ShapeMatching.Tests/SignalSupport.cs"
+    },
+    {
+      "SourcePath": "src/tests/VendorVote.Kernel.Tests/Oracle.cs",
+      "GitBlob": "16b98e32c68d65edb94563464a0c49627af7af6c",
+      "Destination": "tests/Industrial.ShapeMatching.Kernel.Tests/Oracle.cs"
+    },
+    {
+      "SourcePath": "src/tests/VendorVote.Kernel.Tests/KernelLifecycleChecks.cs",
+      "GitBlob": "d34b76ecba32ed78c172c648ffb1e0dee140ad42",
+      "Destination": "tests/Industrial.ShapeMatching.Kernel.Tests/KernelLifecycleChecks.cs"
+    },
+    {
+      "SourcePath": "src/tests/VendorVote.Kernel.Tests/SimdAccumulatorChecks.cs",
+      "GitBlob": "4cccfeeeb96b2959c15239a4077541d08892663f",
+      "Destination": "tests/Industrial.ShapeMatching.Kernel.Tests/SimdAccumulatorChecks.cs"
+    },
+    {
+      "SourcePath": "src/tests/VendorVote.Kernel.Tests/HorizontalLocalChecks.cs",
+      "GitBlob": "0a80b8df6ae0a64d427dc16bd047c4eeb71c3151",
+      "Destination": "tests/Industrial.ShapeMatching.Kernel.Tests/HorizontalLocalChecks.cs"
+    },
+    {
+      "SourcePath": "src/tests/VendorVote.Kernel.Tests/LocalSearchChecks.cs",
+      "GitBlob": "2fc03ef6966ae30bb6ba1ec85923d82cd9149ef7",
+      "Destination": "tests/Industrial.ShapeMatching.Kernel.Tests/LocalSearchChecks.cs"
+    }
+  ],
+  "Transforms": [
+    "Replace using CKVision.Rebuilt with using Industrial.ShapeMatching.Internal.",
+    "Remove source-linked compile declarations; use ProjectReference to the extracted SDK.",
+    "Core Program becomes partial and invokes new public API integration checks. Core report creates its parent directory.",
+    "Kernel Oracle report gains optional timestamped path, SDK assembly hash, extraction provenance wording and a forced native route test.",
+    "Normalize text line endings and final newline."
+  ],
+  "NewFiles": [
+    "PublicChecks.cs: public API contracts and clearly labelled independent synthetic/real-photo integration cases.",
+    "NativeRouteChecks.cs: forced optional native/fallback path against independent scalar full-sort oracle.",
+    "examples/Common/ImageFiles.cs: P5 reader, crop and BCL PNG/SVG export."
+  ],
+  "ScientificClaim": "Tests preserve upstream historical evidence limitations; no assertion of proprietary binary equivalence. The photograph integration fixture is CC0 and a same-image crop, not an independent industrial acquisition."
+}

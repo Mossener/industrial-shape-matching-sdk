@@ -1,0 +1,1030 @@
+{
+  "Passed": true,
+  "Completed": true,
+  "BaselineCommit": "57800a7",
+  "BaselineVoteBlob": "8186c4d65350a2e3ce480d62dac80650cefb09c4",
+  "BaselineWorkersBlob": "285d147223089a5c110dc89a1403720f310b89f3",
+  "BaselineNativeBinding": "Original test stub returns -1; managed fallback only",
+  "SdkNativeBinding": "No optional native helper in test output",
+  "Method": "Separate committed original sources compiled into validation executable; SDK referenced as independent compiled assembly. Seven output fields compared as exact IEEE754 bits; no timing comparison.",
+  "Cases": 50,
+  "Failed": 0,
+  "ResultFieldsCompared": 210,
+  "Checks": [
+    {
+      "Id": "controlled-0-t1-pSame",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 128.1443231859278,
+          "Y": 103.84926165269667,
+          "Angle": -0.0005276714896353951,
+          "Scale": 0.9997707432498486,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 128.1443231859278,
+          "Y": 103.84926165269667,
+          "Angle": -0.0005276714896353951,
+          "Scale": 0.9997707432498486,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-1-t1-pSame",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 115.79956250103795,
+          "Y": 91.24011354795039,
+          "Angle": 13.164918416717091,
+          "Scale": 1.000219927568954,
+          "Score": 97.67647058823529,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 115.79956250103795,
+          "Y": 91.24011354795039,
+          "Angle": 13.164918416717091,
+          "Scale": 1.000219927568954,
+          "Score": 97.67647058823529,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-2-t1-pSame",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 138.17660901273723,
+          "Y": 110.76583145897058,
+          "Angle": -12.71517378604176,
+          "Scale": 0.9989371090864124,
+          "Score": 98.82352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 138.17660901273723,
+          "Y": 110.76583145897058,
+          "Angle": -12.71517378604176,
+          "Scale": 0.9989371090864124,
+          "Score": 98.82352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-3-t1-pSame",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 125.20057831216046,
+          "Y": 100.75960947170506,
+          "Angle": 7.163664048665379,
+          "Scale": 0.8996199598082838,
+          "Score": 98.58823529411765,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 125.20057831216046,
+          "Y": 100.75960947170506,
+          "Angle": 7.163664048665379,
+          "Scale": 0.8996199598082838,
+          "Score": 98.58823529411765,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-4-t1-pSame",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 130.8068931706439,
+          "Y": 108.24785226357236,
+          "Angle": -8.165670632585204,
+          "Scale": 1.100054059781035,
+          "Score": 98.52941176470588,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 130.8068931706439,
+          "Y": 108.24785226357236,
+          "Angle": -8.165670632585204,
+          "Scale": 1.100054059781035,
+          "Score": 98.52941176470588,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "contrast-inverted-t1-pSame",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "blank-negative-t1-pSame",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "roi-boundary-t1-pSame",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 80.13776351667119,
+          "Y": 70.85349817950764,
+          "Angle": -0.0013629862932020842,
+          "Scale": 0.9993673935639372,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 80.13776351667119,
+          "Y": 70.85349817950764,
+          "Angle": -0.0013629862932020842,
+          "Scale": 0.9993673935639372,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-0-t1-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "controlled-1-t1-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "controlled-2-t1-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "controlled-3-t1-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "controlled-4-t1-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "contrast-inverted-t1-pOpposite",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 128.19270832501056,
+          "Y": 103.76787664296175,
+          "Angle": 13.42042292983007,
+          "Scale": 0.9998280389505695,
+          "Score": 97.32352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 128.19270832501056,
+          "Y": 103.76787664296175,
+          "Angle": 13.42042292983007,
+          "Scale": 0.9998280389505695,
+          "Score": 97.32352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "blank-negative-t1-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "roi-boundary-t1-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "controlled-0-t1-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 128.1443231859278,
+          "Y": 103.84926165269667,
+          "Angle": -0.0005276714896353951,
+          "Scale": 0.9997707432498486,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 128.1443231859278,
+          "Y": 103.84926165269667,
+          "Angle": -0.0005276714896353951,
+          "Scale": 0.9997707432498486,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-1-t1-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 115.79956250103795,
+          "Y": 91.24011354795039,
+          "Angle": 13.164918416717091,
+          "Scale": 1.000219927568954,
+          "Score": 97.67647058823529,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 115.79956250103795,
+          "Y": 91.24011354795039,
+          "Angle": 13.164918416717091,
+          "Scale": 1.000219927568954,
+          "Score": 97.67647058823529,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-2-t1-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 138.17660901273723,
+          "Y": 110.76583145897058,
+          "Angle": -12.71517378604176,
+          "Scale": 0.9989371090864124,
+          "Score": 98.82352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 138.17660901273723,
+          "Y": 110.76583145897058,
+          "Angle": -12.71517378604176,
+          "Scale": 0.9989371090864124,
+          "Score": 98.82352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-3-t1-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 125.20057831216046,
+          "Y": 100.75960947170506,
+          "Angle": 7.163664048665379,
+          "Scale": 0.8996199598082838,
+          "Score": 98.58823529411765,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 125.20057831216046,
+          "Y": 100.75960947170506,
+          "Angle": 7.163664048665379,
+          "Scale": 0.8996199598082838,
+          "Score": 98.58823529411765,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-4-t1-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 130.8068931706439,
+          "Y": 108.24785226357236,
+          "Angle": -8.165670632585204,
+          "Scale": 1.100054059781035,
+          "Score": 98.52941176470588,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 130.8068931706439,
+          "Y": 108.24785226357236,
+          "Angle": -8.165670632585204,
+          "Scale": 1.100054059781035,
+          "Score": 98.52941176470588,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "contrast-inverted-t1-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 128.19270832501056,
+          "Y": 103.76787664296175,
+          "Angle": 13.42042292983007,
+          "Scale": 0.9998280389505695,
+          "Score": 97.32352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 128.19270832501056,
+          "Y": 103.76787664296175,
+          "Angle": 13.42042292983007,
+          "Scale": 0.9998280389505695,
+          "Score": 97.32352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "blank-negative-t1-pEither",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "roi-boundary-t1-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 80.13776351667119,
+          "Y": 70.85349817950764,
+          "Angle": -0.0013629862932020842,
+          "Scale": 0.9993673935639372,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 80.13776351667119,
+          "Y": 70.85349817950764,
+          "Angle": -0.0013629862932020842,
+          "Scale": 0.9993673935639372,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-0-t4-pSame",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 128.1443231859278,
+          "Y": 103.84926165269667,
+          "Angle": -0.0005276714896353951,
+          "Scale": 0.9997707432498486,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 128.1443231859278,
+          "Y": 103.84926165269667,
+          "Angle": -0.0005276714896353951,
+          "Scale": 0.9997707432498486,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-1-t4-pSame",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 115.79956250103795,
+          "Y": 91.24011354795039,
+          "Angle": 13.164918416717091,
+          "Scale": 1.000219927568954,
+          "Score": 97.67647058823529,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 115.79956250103795,
+          "Y": 91.24011354795039,
+          "Angle": 13.164918416717091,
+          "Scale": 1.000219927568954,
+          "Score": 97.67647058823529,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-2-t4-pSame",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 138.17660901273723,
+          "Y": 110.76583145897058,
+          "Angle": -12.71517378604176,
+          "Scale": 0.9989371090864124,
+          "Score": 98.82352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 138.17660901273723,
+          "Y": 110.76583145897058,
+          "Angle": -12.71517378604176,
+          "Scale": 0.9989371090864124,
+          "Score": 98.82352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-3-t4-pSame",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 125.20057831216046,
+          "Y": 100.75960947170506,
+          "Angle": 7.163664048665379,
+          "Scale": 0.8996199598082838,
+          "Score": 98.58823529411765,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 125.20057831216046,
+          "Y": 100.75960947170506,
+          "Angle": 7.163664048665379,
+          "Scale": 0.8996199598082838,
+          "Score": 98.58823529411765,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-4-t4-pSame",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 130.8068931706439,
+          "Y": 108.24785226357236,
+          "Angle": -8.165670632585204,
+          "Scale": 1.100054059781035,
+          "Score": 98.52941176470588,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 130.8068931706439,
+          "Y": 108.24785226357236,
+          "Angle": -8.165670632585204,
+          "Scale": 1.100054059781035,
+          "Score": 98.52941176470588,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "contrast-inverted-t4-pSame",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "blank-negative-t4-pSame",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "roi-boundary-t4-pSame",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 80.13776351667119,
+          "Y": 70.85349817950764,
+          "Angle": -0.0013629862932020842,
+          "Scale": 0.9993673935639372,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 80.13776351667119,
+          "Y": 70.85349817950764,
+          "Angle": -0.0013629862932020842,
+          "Scale": 0.9993673935639372,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-0-t4-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "controlled-1-t4-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "controlled-2-t4-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "controlled-3-t4-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "controlled-4-t4-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "contrast-inverted-t4-pOpposite",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 128.19270832501056,
+          "Y": 103.76787664296175,
+          "Angle": 13.42042292983007,
+          "Scale": 0.9998280389505695,
+          "Score": 97.32352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 128.19270832501056,
+          "Y": 103.76787664296175,
+          "Angle": 13.42042292983007,
+          "Scale": 0.9998280389505695,
+          "Score": 97.32352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "blank-negative-t4-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "roi-boundary-t4-pOpposite",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "controlled-0-t4-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 128.1443231859278,
+          "Y": 103.84926165269667,
+          "Angle": -0.0005276714896353951,
+          "Scale": 0.9997707432498486,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 128.1443231859278,
+          "Y": 103.84926165269667,
+          "Angle": -0.0005276714896353951,
+          "Scale": 0.9997707432498486,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-1-t4-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 115.79956250103795,
+          "Y": 91.24011354795039,
+          "Angle": 13.164918416717091,
+          "Scale": 1.000219927568954,
+          "Score": 97.67647058823529,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 115.79956250103795,
+          "Y": 91.24011354795039,
+          "Angle": 13.164918416717091,
+          "Scale": 1.000219927568954,
+          "Score": 97.67647058823529,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-2-t4-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 138.17660901273723,
+          "Y": 110.76583145897058,
+          "Angle": -12.71517378604176,
+          "Scale": 0.9989371090864124,
+          "Score": 98.82352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 138.17660901273723,
+          "Y": 110.76583145897058,
+          "Angle": -12.71517378604176,
+          "Scale": 0.9989371090864124,
+          "Score": 98.82352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-3-t4-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 125.20057831216046,
+          "Y": 100.75960947170506,
+          "Angle": 7.163664048665379,
+          "Scale": 0.8996199598082838,
+          "Score": 98.58823529411765,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 125.20057831216046,
+          "Y": 100.75960947170506,
+          "Angle": 7.163664048665379,
+          "Scale": 0.8996199598082838,
+          "Score": 98.58823529411765,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "controlled-4-t4-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 130.8068931706439,
+          "Y": 108.24785226357236,
+          "Angle": -8.165670632585204,
+          "Scale": 1.100054059781035,
+          "Score": 98.52941176470588,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 130.8068931706439,
+          "Y": 108.24785226357236,
+          "Angle": -8.165670632585204,
+          "Scale": 1.100054059781035,
+          "Score": 98.52941176470588,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "contrast-inverted-t4-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 128.19270832501056,
+          "Y": 103.76787664296175,
+          "Angle": 13.42042292983007,
+          "Scale": 0.9998280389505695,
+          "Score": 97.32352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 128.19270832501056,
+          "Y": 103.76787664296175,
+          "Angle": 13.42042292983007,
+          "Scale": 0.9998280389505695,
+          "Score": 97.32352941176471,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "blank-negative-t4-pEither",
+      "Passed": true,
+      "Expected": [],
+      "Actual": [],
+      "ExpectedCount": 0,
+      "ActualCount": 0
+    },
+    {
+      "Id": "roi-boundary-t4-pEither",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 80.13776351667119,
+          "Y": 70.85349817950764,
+          "Angle": -0.0013629862932020842,
+          "Scale": 0.9993673935639372,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "Actual": [
+        {
+          "X": 80.13776351667119,
+          "Y": 70.85349817950764,
+          "Angle": -0.0013629862932020842,
+          "Scale": 0.9993673935639372,
+          "Score": 99.70588235294117,
+          "Width": 96,
+          "Height": 80
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "real-photo-t1",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 294.32793833956777,
+          "Y": 159.54980850134757,
+          "Angle": -0.13110923234188476,
+          "Scale": 1,
+          "Score": 96.40816326530613,
+          "Width": 260,
+          "Height": 300
+        }
+      ],
+      "Actual": [
+        {
+          "X": 294.32793833956777,
+          "Y": 159.54980850134757,
+          "Angle": -0.13110923234188476,
+          "Scale": 1,
+          "Score": 96.40816326530613,
+          "Width": 260,
+          "Height": 300
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    },
+    {
+      "Id": "real-photo-t4",
+      "Passed": true,
+      "Expected": [
+        {
+          "X": 294.32793833956777,
+          "Y": 159.54980850134757,
+          "Angle": -0.13110923234188476,
+          "Scale": 1,
+          "Score": 96.40816326530613,
+          "Width": 260,
+          "Height": 300
+        }
+      ],
+      "Actual": [
+        {
+          "X": 294.32793833956777,
+          "Y": 159.54980850134757,
+          "Angle": -0.13110923234188476,
+          "Scale": 1,
+          "Score": 96.40816326530613,
+          "Width": 260,
+          "Height": 300
+        }
+      ],
+      "ExpectedCount": 1,
+      "ActualCount": 1
+    }
+  ],
+  "SourceFiles": [
+    {
+      "Name": "VendorVoteMatch.cs",
+      "SHA256": "AB13FA72A20B8153742F13809F563E67121D0E6057CCDF47865BC3919FDCE196"
+    },
+    {
+      "Name": "VendorWorkers.cs",
+      "SHA256": "B1B7F45CC8D3CBFEE761FEFD164D7C9AC6A820176C36A276F4C0474B9544FAD7"
+    },
+    {
+      "Name": "Stubs.cs",
+      "SHA256": "E0A79C350F07241AA7F2A0BB692E65A84D223924BDBB0E2A68149E82EAB0179B"
+    }
+  ],
+  "FullLocalReportSHA256": "9ace4342e191cd10236d0ae4ff1160b5dea2f75cab884ccf7ed9dadf4676d52e"
+}

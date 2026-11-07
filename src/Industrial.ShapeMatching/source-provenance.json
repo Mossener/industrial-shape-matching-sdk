@@ -1,0 +1,26 @@
+{
+  "schema": "Industrial.ShapeMatching.SourceProvenance.v1",
+  "sourceRepository": "https://github.com/Mossener/CKVisionBuilder-x64",
+  "files": [
+    {
+      "source": "src/app/VendorVoteMatch.cs",
+      "sourceCommit": "57800a7a84b19ec90de9f18ac3ff210b0c418d97",
+      "sourceSha256": "93f96a2c593b50bb6ac43deea8adbab323525470054f2ae12306a698281a55e9",
+      "destination": "Internal/VendorVoteMatch.cs",
+      "destinationSha256": "c8e468e55f50390afc2f83f3f20f21d17ba11405ac8ed1186700f026c12ccb7d",
+      "transformations": [
+        "Replace namespace CKVision.Rebuilt with Industrial.ShapeMatching.Internal."
+      ]
+    },
+    {
+      "source": "src/app/VendorWorkers.cs",
+      "sourceCommit": "57800a7a84b19ec90de9f18ac3ff210b0c418d97",
+      "sourceSha256": "5e43f53da6f409294570e8de2fec9bd74f8c6b720ccc96509e67823689742070",
+      "destination": "Internal/VendorWorkers.cs",
+      "destinationSha256": "f76d1ba398650d0ff640f2ef2847b01f08dc7efdf3c0b757c07415c052d9105d",
+      "transformations": [
+        "Replace namespace CKVision.Rebuilt with Industrial.ShapeMatching.Internal."
+      ]
+    }
+  ]
+}

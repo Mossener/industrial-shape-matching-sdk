@@ -1,0 +1,161 @@
+{
+  "Completed": true,
+  "Passed": true,
+  "Scenario": "synthetic",
+  "Scope": "Owned grayscale snapshot + public Match; fixture rendering/I-O/model training excluded. No frame-result cache. Training measured separately.",
+  "DataKind": "Controlled synthetic polygon rasterizations with independently supplied position/angle truth; not real-image industrial validation.",
+  "Environment": {
+    "Cpu": "13th Gen Intel(R) Core(TM) i5-13500HX",
+    "LogicalProcessors": 20,
+    "Framework": ".NET 10.0.3",
+    "OS": "Microsoft Windows 10.0.26200",
+    "Architecture": "X64",
+    "Avx2": true,
+    "Ssse3": true,
+    "RuntimeVersion": "10.0.3",
+    "AssemblySHA256": "2E603A778BBF68E03E2C85C5E6479108BD6DE2874607EF6060C8E7DA42F9C203"
+  },
+  "Width": 1024,
+  "Height": 1024,
+  "FrameCount": 8,
+  "Iterations": 100,
+  "Warmup": 20,
+  "Training": {
+    "PyramidLevels": 4,
+    "EdgeThreshold": 50,
+    "MaxFeatures": 200,
+    "LearningPolicy": 0,
+    "WeakThresholdPercent": 50,
+    "MinContourLength": 0,
+    "StrongSupportPercent": 25
+  },
+  "Search": {
+    "MinimumAngle": -20,
+    "MaximumAngle": 20,
+    "MinimumScale": 1,
+    "MaximumScale": 1,
+    "MinimumScore": 60,
+    "MaxMatches": 1,
+    "CandidateCount": 64,
+    "Threads": 1,
+    "Polarity": 2,
+    "MinCenterDistance": 0,
+    "Roi": null
+  },
+  "FeatureCount": 120,
+  "PyramidLevels": 4,
+  "TrainingMilliseconds": 24.2498,
+  "Frames": [
+    {
+      "Frame": 0,
+      "PixelSHA256": "0B4218E513D4EA763251F8AF457CA63722293048069B6AF02D1081FF7F508D33",
+      "ExpectedX": 360.25,
+      "ExpectedY": 490.75,
+      "ExpectedAngle": -12
+    },
+    {
+      "Frame": 1,
+      "PixelSHA256": "1EA5477DF7C5813A5F327AA93FCF9B582D379C3E96E9DAD9BC7A244E511CC0A5",
+      "ExpectedX": 379.25,
+      "ExpectedY": 479.75,
+      "ExpectedAngle": -9
+    },
+    {
+      "Frame": 2,
+      "PixelSHA256": "CEBA45F5847EFBE56D8EDE32E6C269C7C66894E912A90A5F6277E3020E1D6155",
+      "ExpectedX": 398.25,
+      "ExpectedY": 468.75,
+      "ExpectedAngle": -6
+    },
+    {
+      "Frame": 3,
+      "PixelSHA256": "764E18A77C2D296F08FC4962684F35B4441E1E7907724615DF63EA84CA1D51DB",
+      "ExpectedX": 417.25,
+      "ExpectedY": 457.75,
+      "ExpectedAngle": -3
+    },
+    {
+      "Frame": 4,
+      "PixelSHA256": "7E583997C067ABD3637D179621428CCFDEFB94FC3A119EA8A74AB1BA78EE3015",
+      "ExpectedX": 436.25,
+      "ExpectedY": 446.75,
+      "ExpectedAngle": 0
+    },
+    {
+      "Frame": 5,
+      "PixelSHA256": "6ED6C46882CF1EE04D46BEC4474FB271367B0343A688CD1697A0262A2835C879",
+      "ExpectedX": 455.25,
+      "ExpectedY": 435.75,
+      "ExpectedAngle": 3
+    },
+    {
+      "Frame": 6,
+      "PixelSHA256": "B99BB923287E5184D8E81E8C7B5FFFAED068AE6F73C3C7B9AABEBCDAE5BAB5AD",
+      "ExpectedX": 474.25,
+      "ExpectedY": 424.75,
+      "ExpectedAngle": 6
+    },
+    {
+      "Frame": 7,
+      "PixelSHA256": "07A077999FD52028926C19E13C41E76A42B1F90CFCEE2CC729F62FCA8E8E7ED1",
+      "ExpectedX": 493.25,
+      "ExpectedY": 413.75,
+      "ExpectedAngle": 9
+    }
+  ],
+  "Summary": {
+    "SnapshotAndMatchMilliseconds": {
+      "Mean": 3.9045579999999998,
+      "Median": 3.85525,
+      "P95": 4.4519,
+      "Min": 3.2817,
+      "Max": 5.7869
+    },
+    "SnapshotMilliseconds": {
+      "Mean": 0.16096700000000008,
+      "Median": 0.1437,
+      "P95": 0.2141,
+      "Min": 0.1115,
+      "Max": 0.9576
+    },
+    "MatchMilliseconds": {
+      "Mean": 3.7293889999999994,
+      "Median": 3.6917,
+      "P95": 4.2768,
+      "Min": 3.1479,
+      "Max": 5.6316
+    },
+    "PreprocessMilliseconds": {
+      "Mean": 2.165796000000001,
+      "Median": 2.0811,
+      "P95": 2.7089,
+      "Min": 1.6549,
+      "Max": 4.0056
+    },
+    "SearchMilliseconds": {
+      "Mean": 0.16337799999999994,
+      "Median": 0.15705000000000013,
+      "P95": 0.18130000000000024,
+      "Min": 0.14369999999999994,
+      "Max": 0.4260999999999999
+    },
+    "RefineMilliseconds": {
+      "Mean": 1.3954899999999995,
+      "Median": 1.4045500000000002,
+      "P95": 1.7362000000000002,
+      "Min": 0.8736999999999999,
+      "Max": 2.0717000000000003
+    },
+    "FailedFrames": 0,
+    "MaxPositionError": 0.13725902772771062,
+    "MaxAngleError": 0.30224514904171507,
+    "ManagedAllocatedBytes": 713197832,
+    "GarbageCollections": [
+      50,
+      48,
+      47
+    ]
+  },
+  "FullLocalReportSHA256": "750d76b2aecf356db210feeda8035dbed2391b430df48d75049956d7571d71a9",
+  "EvidenceNote": "Compact summary; raw samples retained locally. Reproduce with the benchmark source and options shown here."
+}

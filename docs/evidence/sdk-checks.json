@@ -1,0 +1,342 @@
+{
+  "Date": "2026-11-07",
+  "Checks": {
+    "core": {
+      "Passed": true,
+      "Completed": true,
+      "Count": 27,
+      "Failed": 0,
+      "Assertions": 1235,
+      "RawReportSHA256": "1772f67b085053e7419cd9a0fa4817ae5b2fc9b9d5599fed3561f906224232a3",
+      "Checks": [
+        {
+          "Name": "Flat and weak profiles cannot dilute supported refinement",
+          "Passed": true
+        },
+        {
+          "Name": "Constrained similarity recomputes center before output",
+          "Passed": true
+        },
+        {
+          "Name": "Narrow angle intervals select the closest periodic endpoint",
+          "Passed": true
+        },
+        {
+          "Name": "Learned fractional normals retain exact math and refinement",
+          "Passed": true
+        },
+        {
+          "Name": "Learning retains a masked two-pixel edge at its physical half-pixel",
+          "Passed": true
+        },
+        {
+          "Name": "Scene direction codes are invariant to contrast scaling",
+          "Passed": true
+        },
+        {
+          "Name": "Scene lookup retains a nonzero low-amplitude gradient",
+          "Passed": true
+        },
+        {
+          "Name": "Full-range pose grid retains the two-degree vendor interval",
+          "Passed": true
+        },
+        {
+          "Name": "Polarity weight table follows the reverse-v2 narrow-cone branches",
+          "Passed": true
+        },
+        {
+          "Name": "ROI constrains direct search at the boundary",
+          "Passed": true
+        },
+        {
+          "Name": "empty search reports completed preprocessing and search diagnostics",
+          "Passed": true
+        },
+        {
+          "Name": "Blank scenes reject coarse candidates at a positive score gate",
+          "Passed": true
+        },
+        {
+          "Name": "Explicit zero-gate primitive retains only a bounded deterministic candidate set",
+          "Passed": true
+        },
+        {
+          "Name": "Histogram candidate scatter preserves full-sort cutoff and coordinate ties",
+          "Passed": true
+        },
+        {
+          "Name": "ROI bounds are applied inside local position search",
+          "Passed": true
+        },
+        {
+          "Name": "Concurrent polarity calls keep deterministic weight tables",
+          "Passed": true
+        },
+        {
+          "Name": "Cancellation is observed during match preprocessing",
+          "Passed": true
+        },
+        {
+          "Name": "Public image snapshot preserves stride/offset and owns its pixels",
+          "Passed": true
+        },
+        {
+          "Name": "Public training validates support, parameters and mask dimensions",
+          "Passed": true
+        },
+        {
+          "Name": "Public matches recover independently rendered translation rotation and scale",
+          "Passed": true
+        },
+        {
+          "Name": "Public search distinguishes negative, multiple targets, ROI and polarity",
+          "Passed": true
+        },
+        {
+          "Name": "Public image/model reuse, cancellation recovery and disposal are explicit",
+          "Passed": true
+        },
+        {
+          "Name": "Public search rejects invalid options before entering the engine",
+          "Passed": true
+        },
+        {
+          "Name": "Equivalent supported angle intervals preserve normalized pose",
+          "Passed": true
+        },
+        {
+          "Name": "Concurrent disposal returns cleanly and prevents new admissions",
+          "Passed": true
+        },
+        {
+          "Name": "P5 reader keeps leading raster whitespace and rejects missing data",
+          "Passed": true
+        },
+        {
+          "Name": "Real CC0 photograph crop localizes at independently known source coordinates",
+          "Passed": true
+        }
+      ]
+    },
+    "kernel": {
+      "Passed": true,
+      "Completed": true,
+      "Count": 13,
+      "Failed": 0,
+      "Assertions": 4140273,
+      "RawReportSHA256": "51df38c03fef1eb55ff071a2d10b997b25a2cca8a76f9769e6fe41254e05b52b",
+      "Checks": [
+        {
+          "Name": "all-511x511-sobel-pairs-three-thresholds-exact-formula-and-magnitude",
+          "Passed": true
+        },
+        {
+          "Name": "topk-full-sort-oracle-all-limits1-through512-signed-extremes-ties-strides",
+          "Passed": true
+        },
+        {
+          "Name": "accumulator-scalar-oracle-all-polarities-oddwidths-strides-poisoned-prefix",
+          "Passed": true
+        },
+        {
+          "Name": "optional-direction-lut-singleton-shape-and-immutable-read",
+          "Passed": true
+        },
+        {
+          "Name": "same-accumulator-changing-windows-and-gate-fallback-independent-score-sort",
+          "Passed": true
+        },
+        {
+          "Name": "actual-serial-parallel-match-seven-result-fields-identical",
+          "Passed": true
+        },
+        {
+          "Name": "cancelled-attempts-do-not-poison-following-real-match",
+          "Passed": true
+        },
+        {
+          "Name": "optional-histogram-topk-boundaries-fullsort-equivalence-and-heap-fallback",
+          "Passed": true
+        },
+        {
+          "Name": "nonpositive-topk-strides-preserve-score-y-x-order-default-and-hinted",
+          "Passed": true
+        },
+        {
+          "Name": "stride3-simd-independent-byte-votes-vector-tails-short-tables-and-canaries",
+          "Passed": true
+        },
+        {
+          "Name": "localsearch-independent-scalar-fullsort-borders-ties-sentinels-and-guard-fallback",
+          "Passed": true
+        },
+        {
+          "Name": "horizontal-local-windows-independent-scalar-all-widths-tail-sentinels-and-short-table",
+          "Passed": true
+        },
+        {
+          "Name": "optional-native-wide-local-route-independent-fullsort-oracle",
+          "Passed": true
+        }
+      ],
+      "SdkAssemblySHA256": "2E603A778BBF68E03E2C85C5E6479108BD6DE2874607EF6060C8E7DA42F9C203",
+      "NativeRoute": {
+        "Expectation": "automatic",
+        "NativeHelperAvailable": false,
+        "ForcedNativeAttempt": true,
+        "ManagedDenseRouteExcluded": true,
+        "IndependentOracle": "Full scalar grid + complete seed sort + scalar local refinement",
+        "ComparedResults": 8
+      }
+    },
+    "kernel-native": {
+      "Passed": true,
+      "Completed": true,
+      "Count": 13,
+      "Failed": 0,
+      "Assertions": 4140273,
+      "RawReportSHA256": "2a225658ae2d4491a2032dcb189917e917cee346ef0ea191c625457011abbabb",
+      "Checks": [
+        {
+          "Name": "all-511x511-sobel-pairs-three-thresholds-exact-formula-and-magnitude",
+          "Passed": true
+        },
+        {
+          "Name": "topk-full-sort-oracle-all-limits1-through512-signed-extremes-ties-strides",
+          "Passed": true
+        },
+        {
+          "Name": "accumulator-scalar-oracle-all-polarities-oddwidths-strides-poisoned-prefix",
+          "Passed": true
+        },
+        {
+          "Name": "optional-direction-lut-singleton-shape-and-immutable-read",
+          "Passed": true
+        },
+        {
+          "Name": "same-accumulator-changing-windows-and-gate-fallback-independent-score-sort",
+          "Passed": true
+        },
+        {
+          "Name": "actual-serial-parallel-match-seven-result-fields-identical",
+          "Passed": true
+        },
+        {
+          "Name": "cancelled-attempts-do-not-poison-following-real-match",
+          "Passed": true
+        },
+        {
+          "Name": "optional-histogram-topk-boundaries-fullsort-equivalence-and-heap-fallback",
+          "Passed": true
+        },
+        {
+          "Name": "nonpositive-topk-strides-preserve-score-y-x-order-default-and-hinted",
+          "Passed": true
+        },
+        {
+          "Name": "stride3-simd-independent-byte-votes-vector-tails-short-tables-and-canaries",
+          "Passed": true
+        },
+        {
+          "Name": "localsearch-independent-scalar-fullsort-borders-ties-sentinels-and-guard-fallback",
+          "Passed": true
+        },
+        {
+          "Name": "horizontal-local-windows-independent-scalar-all-widths-tail-sentinels-and-short-table",
+          "Passed": true
+        },
+        {
+          "Name": "optional-native-wide-local-route-independent-fullsort-oracle",
+          "Passed": true
+        }
+      ],
+      "SdkAssemblySHA256": "2E603A778BBF68E03E2C85C5E6479108BD6DE2874607EF6060C8E7DA42F9C203",
+      "NativeRoute": {
+        "Expectation": "enabled",
+        "NativeHelperAvailable": true,
+        "ForcedNativeAttempt": true,
+        "ManagedDenseRouteExcluded": true,
+        "IndependentOracle": "Full scalar grid + complete seed sort + scalar local refinement",
+        "ComparedResults": 8
+      }
+    },
+    "kernel-scalar": {
+      "Passed": true,
+      "Completed": true,
+      "Count": 13,
+      "Failed": 0,
+      "Assertions": 4140274,
+      "RawReportSHA256": "bc24a0f352fcebf874bccad891ce553b9028cbca7a620ba13dc50b9e719122ea",
+      "Checks": [
+        {
+          "Name": "all-511x511-sobel-pairs-three-thresholds-exact-formula-and-magnitude",
+          "Passed": true
+        },
+        {
+          "Name": "topk-full-sort-oracle-all-limits1-through512-signed-extremes-ties-strides",
+          "Passed": true
+        },
+        {
+          "Name": "accumulator-scalar-oracle-all-polarities-oddwidths-strides-poisoned-prefix",
+          "Passed": true
+        },
+        {
+          "Name": "optional-direction-lut-singleton-shape-and-immutable-read",
+          "Passed": true
+        },
+        {
+          "Name": "same-accumulator-changing-windows-and-gate-fallback-independent-score-sort",
+          "Passed": true
+        },
+        {
+          "Name": "actual-serial-parallel-match-seven-result-fields-identical",
+          "Passed": true
+        },
+        {
+          "Name": "cancelled-attempts-do-not-poison-following-real-match",
+          "Passed": true
+        },
+        {
+          "Name": "optional-histogram-topk-boundaries-fullsort-equivalence-and-heap-fallback",
+          "Passed": true
+        },
+        {
+          "Name": "nonpositive-topk-strides-preserve-score-y-x-order-default-and-hinted",
+          "Passed": true
+        },
+        {
+          "Name": "stride3-simd-independent-byte-votes-vector-tails-short-tables-and-canaries",
+          "Passed": true
+        },
+        {
+          "Name": "localsearch-independent-scalar-fullsort-borders-ties-sentinels-and-guard-fallback",
+          "Passed": true
+        },
+        {
+          "Name": "horizontal-local-windows-independent-scalar-all-widths-tail-sentinels-and-short-table",
+          "Passed": true
+        },
+        {
+          "Name": "optional-native-wide-local-route-independent-fullsort-oracle",
+          "Passed": true
+        }
+      ],
+      "SdkAssemblySHA256": "2E603A778BBF68E03E2C85C5E6479108BD6DE2874607EF6060C8E7DA42F9C203",
+      "NativeRoute": {
+        "Expectation": "disabled",
+        "NativeHelperAvailable": false,
+        "ForcedNativeAttempt": true,
+        "ManagedDenseRouteExcluded": true,
+        "IndependentOracle": "Full scalar grid + complete seed sort + scalar local refinement",
+        "ComparedResults": 8
+      }
+    }
+  },
+  "NativeCtest": {
+    "Passed": 2,
+    "Failed": 0,
+    "Compiler": "GCC 15.1.0 / MinGW-w64 UCRT64"
+  },
+  "SourceBaseline": "57800a7a84b19ec90de9f18ac3ff210b0c418d97"
+}
