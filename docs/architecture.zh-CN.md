@@ -2,7 +2,7 @@
 
 [English](architecture.md)
 
-SDK 从 [CKVisionBuilder x64 固定提交](https://github.com/Mossener/CKVisionBuilder-x64/tree/57800a7a84b19ec90de9f18ac3ff210b0c418d97) 提取整数方向码投票后端。主体是 C#，可选 C++ 内核只负责局部候选评分。模板训练、逐帧匹配和应用接入分别处理。
+SDK 保留上游固定提交 `57800a7a84b19ec90de9f18ac3ff210b0c418d97` 的整数方向码投票后端。主体是 C#，可选 C++ 内核只负责局部候选评分。模板训练、逐帧匹配和应用接入分别处理。
 
 ```mermaid
 flowchart TD

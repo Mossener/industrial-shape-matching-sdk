@@ -1,6 +1,6 @@
 # Extraction validation — 2026-11-07
 
-This SDK extracts the committed CKVisionBuilder x64 direction-voting backend at `57800a7a84b19ec90de9f18ac3ff210b0c418d97`. These are actual local runs on Windows x64, not historical product results or a comparison claiming algorithmic improvement.
+This SDK extracts the committed direction-voting backend at upstream commit `57800a7a84b19ec90de9f18ac3ff210b0c418d97`. These are actual local runs on Windows x64, not historical product results or a comparison claiming algorithmic improvement.
 
 ## Build and correctness
 

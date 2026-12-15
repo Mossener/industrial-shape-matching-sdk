@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-独立的 **.NET 10 / x64** 灰度形状定位 SDK。从 [CKVisionBuilder x64](https://github.com/Mossener/CKVisionBuilder-x64) 的快速方向投票后端提取，采用整数方向码投票和金字塔由粗到细搜索。
+独立的 **.NET 10 / x64** 灰度形状定位 SDK，采用整数方向码投票和金字塔由粗到细搜索。
 
 适用于刚性零件定位、元件对齐和重复目标检测，输出平移、平面旋转和统一尺度。不需要神经网络或 GPU；完整托管匹配流程可脱离 WPF、OpenCV、相机 SDK 和产品程序构建。
 
@@ -82,6 +82,6 @@ dotnet run --project examples/Benchmark -c Release -- --scenario synthetic --thr
 
 ## 来源和许可
 
-基线为 CKVisionBuilder x64 的 [`57800a7`](https://github.com/Mossener/CKVisionBuilder-x64/tree/57800a7a84b19ec90de9f18ac3ff210b0c418d97) 提交、方向投票后端 3；哈希和提取修改见[来源清单](src/Industrial.ShapeMatching/source-provenance.json)。
+基线为方向投票后端 3，上游固定提交 `57800a7a84b19ec90de9f18ac3ff210b0c418d97`；哈希和提取修改见[来源清单](src/Industrial.ShapeMatching/source-provenance.json)。
 
 上游为依据已记录的方向投票行为独立重建的实现，不承诺与厂商二进制逐位一致；本 SDK 未使用上游产品的 line2Dup 后端。SDK 代码和示例采用 [MIT](LICENSE)，图像及依赖声明见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。

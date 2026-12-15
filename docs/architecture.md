@@ -2,7 +2,7 @@
 
 [简体中文](architecture.zh-CN.md)
 
-The SDK preserves the direction-voting implementation extracted from [CKVisionBuilder x64](https://github.com/Mossener/CKVisionBuilder-x64/tree/57800a7a84b19ec90de9f18ac3ff210b0c418d97). It separates model training, per-frame matching and application integration. The primary algorithm is managed C#; an optional C++ helper accelerates local candidate scoring.
+The SDK preserves a pinned direction-voting implementation extracted at upstream commit `57800a7a84b19ec90de9f18ac3ff210b0c418d97`. It separates model training, per-frame matching and application integration. The primary algorithm is managed C#; an optional C++ helper accelerates local candidate scoring.
 
 ```mermaid
 flowchart TD

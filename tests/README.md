@@ -12,7 +12,7 @@ overwrite existing reports; without `--report`, it creates a timestamped report
 under `artifacts/`. Tests use the SDK assembly through `ProjectReference`.
 
 - Core regressions and independent scalar kernel oracles were extracted from
-  CKVisionBuilder-x64 commit `57800a7`; see the repository provenance document
+  the pinned upstream commit `57800a7`; see the repository provenance document
   for the exact source identity. Original comments describe reverse-engineering
   evidence and its limitations; they are not claims of proprietary equivalence.
 - Public API regressions cover packed/strided owned image snapshots, training

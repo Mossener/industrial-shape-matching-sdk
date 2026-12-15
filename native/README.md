@@ -21,7 +21,7 @@ cmake --install native/build --prefix native/install
 
 The Windows binary is `native/build/industrial_shape_native.dll`. Place the
 DLL in the application's native-library search directory when using the SDK's
-optional accelerator. Do not rename or load the full CKVisionBuilder native
+optional accelerator. Do not rename or load the full product native
 DLL. Compiler runtime dependencies depend on the selected compiler; include
 its required runtimes and notices when redistributing a binary.
 
@@ -75,9 +75,8 @@ custom small native thread stacks must account for it.
 
 ## Provenance and verification limits
 
-`src/vendor_local_topk.h` is an exact byte-for-byte snapshot from
-[`Mossener/CKVisionBuilder-x64`](https://github.com/Mossener/CKVisionBuilder-x64),
-commit `57800a7a84b19ec90de9f18ac3ff210b0c418d97`, path
+`src/vendor_local_topk.h` is an exact byte-for-byte snapshot from the pinned
+upstream commit `57800a7a84b19ec90de9f18ac3ff210b0c418d97`, path
 `src/native/vendor_local_topk.h`. SHA-256:
 
 ```text

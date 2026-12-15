@@ -2,9 +2,9 @@
 
 [简体中文](README.zh-CN.md)
 
-A standalone **.NET 10 / x64** SDK for locating a trained shape in grayscale images. It uses integer direction-code voting and coarse-to-fine pyramid search, extracted from the fast direction-voting backend in [CKVisionBuilder x64](https://github.com/Mossener/CKVisionBuilder-x64).
+A standalone **.NET 10 / x64** SDK for locating a trained shape in grayscale images. It uses integer direction-code voting and coarse-to-fine pyramid search.
 
-Use it for rigid-part localization, component alignment, and repeated-object inspection where translation, in-plane rotation and uniform scale are the required pose parameters. No neural model or GPU is needed. The .NET matching pipeline builds without WPF, OpenCV, a camera SDK or the CKVisionBuilder application.
+Use it for rigid-part localization, component alignment, and repeated-object inspection where translation, in-plane rotation and uniform scale are the required pose parameters. No neural model or GPU is needed. The .NET matching pipeline builds without WPF, OpenCV, a camera SDK or any product application.
 
 ## Capabilities
 
@@ -90,6 +90,6 @@ This extraction preserves the committed upstream algorithm. The product's separa
 
 ## Source and license
 
-Source baseline: CKVisionBuilder x64 commit [`57800a7`](https://github.com/Mossener/CKVisionBuilder-x64/tree/57800a7a84b19ec90de9f18ac3ff210b0c418d97), direction-voting backend 3. Exact hashes and extraction transformations are recorded in [source-provenance.json](src/Industrial.ShapeMatching/source-provenance.json).
+Source baseline: direction-voting backend 3 at the pinned upstream commit `57800a7a84b19ec90de9f18ac3ff210b0c418d97`. Exact hashes and extraction transformations are recorded in [source-provenance.json](src/Industrial.ShapeMatching/source-provenance.json).
 
 The upstream implementation is an independent reconstruction informed by documented direction-voting behavior; this SDK does not claim vendor binary equivalence. It does not use the upstream product's line2Dup backend. SDK source and examples are licensed under [MIT](LICENSE); individual fixture and dependency notices appear in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
